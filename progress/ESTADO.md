@@ -91,38 +91,44 @@ Hugo**, y se toma después de leer los diez pliegos, no antes.
 
 ## Siguiente tarea: los diez pliegos, y son de Hugo
 
-> **Avance: 5 de 10.** Pliego 1 (ASEPEYO, CP00004/2025), 8 filas. Pliego 6 (Llíria, 1401Q/2025),
+> **Avance: 6 de 10.** Pliego 1 (ASEPEYO, CP00004/2025), 8 filas. Pliego 6 (Llíria, 1401Q/2025),
 > 9 filas. Pliego 9 (Briviesca, 922/2025, obras), 15 filas. Pliego 10 (Gijón, 73234W/2024,
 > servicios, repartido en CCP, pliego modelo y PPT), 11 filas. Pliego 2 (TRAGSA, TSA0079889,
-> servicios de limpieza en altura), 18 filas, cerrado el 10/11/2026. Las 61 están en
-> `corpus/anotaciones-pliegos.csv`. Siguiente: **pliego 7** (Junta de Castilla y León, obras,
-> 65 págs), el más corto de los cinco que quedan. Método y marcadores en
+> servicios de limpieza en altura), 18 filas. Pliego 7 (Junta de Castilla y León, A2025/010638,
+> obras con fondos europeos y tramitación urgente), 10 filas, cerrado el 09/12/2026. Las 71 están en
+> `corpus/anotaciones-pliegos.csv`. Siguiente: **pliego 3** (Puerto del Rosario, servicios, 70
+> págs), el más corto de los cuatro que quedan. Método y marcadores en
 > `corpus/PROTOCOLO-LECTURA.md`.
 >
-> **La señal aguanta, con n = 5:** `momento` sale **39 de admisión, 21 de ejecución y 1 de
-> valoración**. De las 39 de admisión, **17 caen entre la propuesta de adjudicación y la
-> formalización** (4 del pliego 1, 3 del 6, 3 del 9, 2 del 10 y 5 del 2). En el pliego 2 el
-> requerimiento pide **una póliza que no aparece en la solvencia**: el requisito solo se descubre
-> al ganar. La única fila de `valoracion` (pliego 10, umbral mínimo de juicio de valor) tiene como
-> consecuencia la exclusión: funciona como un riesgo de admisión.
+> **La señal aguanta, con n = 6:** `momento` sale **44 de admisión, 26 de ejecución y 1 de
+> valoración**. De las 44 de admisión, **19 caen entre la propuesta de adjudicación y la
+> formalización** (4 del pliego 1, 3 del 6, 3 del 9, 2 del 10, 5 del 2 y 2 del 7). En el pliego 7
+> la **urgencia reduce a la mitad** los plazos de ese tramo: 5 días hábiles para el requerimiento y
+> la mitad de 15 para formalizar. En el pliego 2 el requerimiento pide **una póliza que no aparece
+> en la solvencia**: el requisito solo se descubre al ganar. La única fila de `valoracion` (pliego
+> 10, umbral mínimo de juicio de valor) tiene como consecuencia la exclusión: funciona como un riesgo
+> de admisión.
+>
+> **El pliego 7 es el primero cuyo motivo publicado coincide con una fila anotada**: la única oferta
+> llegó fuera de plazo (cl. 17). Y es el primero en que el cuadro remite a la consecuencia solo con
+> un artículo («Atribución del compromiso adscripción art. 211.1.f: Sí»): la cita lleva esa línea.
 >
 > **Primer contrato de régimen privado** (pliego 2): Tragsa es medio propio, y efectos y extinción
 > se rigen por el derecho privado (cl. 23). Aparece un riesgo que ningún pliego anterior tenía: el
 > contrato cae si la Administración retira el encargo a Tragsa (`quien_controla` = `tercero`).
 >
 > **Cautela de recuento:** 5 filas de admisión del pliego 9 salen de una sola lista (cl. 14). Si
-> se cuentan como una, la admisión baja a 35 de 57.
+> se cuentan como una, la admisión baja a 40 de 67.
 >
 > **Cautela de método:** en el pliego 9, Claude redactó el criterio de 5 filas; en el pliego 10,
 > Claude reescribió `como_se_falla` en 8 de las 11 filas y rehízo la de la garantía; en el pliego
 > 2, Claude añadió 5 filas de ejecución (lo dicen sus `notas`) y reescribió `como_se_falla` en 9
-> de las 13 de Hugo. La detección de las filas de admisión es de Hugo; al agrupar hay que tenerlo
-> presente.
+> de las 13 de Hugo; en el pliego 7, las 10 filas las detectó Hugo, y Claude reescribió
+> `como_se_falla` en 9 tras explicarle cada corrección. Al agrupar hay que tenerlo presente.
 >
 > **Regla de severidad fijada el 20/10/2026**: pierdes el contrato o te prohíben contratar =
-> `alta`; pierdes dinero acotado = `media`; molestia = `baja`. **54 de 61 filas son `alta`**, y las
-> 18 del pliego 2 lo son todas: la columna ya no discrimina. Se revisa al inducir la rúbrica, no
-> antes.
+> `alta`; pierdes dinero acotado = `media`; molestia = `baja`. **62 de 71 filas son `alta`**: la
+> columna ya no discrimina. Se revisa al inducir la rúbrica, no antes.
 
 **Paso 2 — la rúbrica, inducida.** `corpus/rubrica-riesgos-lcsp.md` es un catálogo **cerrado**
 —la métrica empareja por `id`— pero **se induce, no se deduce**: leer diez pliegos a mano,
