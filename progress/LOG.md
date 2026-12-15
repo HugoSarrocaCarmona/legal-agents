@@ -1,5 +1,38 @@
 # 📜 Project Log
 
+## [15/12/2026] — 🧭 Orientación profesional: derecho digital, no contratación pública
+
+Decisión de Hugo, no de Claude. Cierra antes de plazo la especialidad que el consejo había
+suspendido seis meses el 15/09.
+
+### ⚖️ Decisión
+
+- **Área: derecho digital — protección de datos y regulación de IA.** Propiedad intelectual
+  queda fuera del núcleo. La automatización de procesos jurídicos no es un área sino el método
+  que se lleva a cualquiera
+- **Motivo, en sus palabras:** la contratación pública no le apasiona, no le ve tanto recorrido
+  y cree que puede aportar más valor en datos e IA
+- **Lo que no cambia:** los diez pliegos y la rúbrica se terminan. Después se intentará que el
+  trabajo sirva a gente real, pero no es prioridad
+- **Lo que sí cambia:** el proyecto siguiente sale del área nueva, no de la inercia. Candidato
+  a valorar entonces, no ahora: las resoluciones de la AEPD como corpus abierto —las
+  condiciones de reutilización están **sin verificar**—
+- `research/03-carrera-y-emprendimiento.md` queda superado en su §4; se marca en su cabecera
+
+### ⚠️ Cautelas
+
+- «No le veo recorrido» es una apreciación, no un dato: el informe 3 sostenía lo contrario con
+  cifras. El motivo suficiente es el primero —no le apasiona—, y basta
+- El repo de pliegos acredita método, no conocimiento del área nueva. Esa brecha se cubre con
+  el proyecto siguiente
+
+### 📌 Pendiente
+
+- Hugo dice haber cerrado el pliego 7 y estar con el 3 (época de exámenes). **Las filas no están
+  en el repo**: `corpus/anotaciones-pliegos.csv` sigue en 61. Subirlas y registrar el pliego 7
+
+---
+
 ## [23/11/2026] — 🧭 Alto en el camino: informe 5 y poda del arnés
 
 Hugo pidió parar para situarse: analizar el vídeo de Eric Risco «Antes de programar con IA en

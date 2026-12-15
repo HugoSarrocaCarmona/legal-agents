@@ -1,7 +1,7 @@
 # 📍 ESTADO DEL PROYECTO
 
 **Punto de entrada. Leer esto primero, antes que cualquier otro documento del repo.**
-Actualizado: 23/11/2026.
+Actualizado: 15/12/2026 (avance de pliegos, al 23/11: ver aviso abajo).
 
 Se mantiene corto a propósito: es lo que se carga al empezar cualquier conversación. Lo que pasó
 y por qué está en [`LOG.md`](LOG.md); el plan por fases, en [`ROADMAP.md`](ROADMAP.md). Si este
@@ -26,6 +26,9 @@ terminar los diez pliegos, no antes.
 | **Vigilancia normativa** (fase 3) | Transversal, ámbito cerrado, sin empezar | [`ROADMAP.md`](ROADMAP.md) |
 
 ## Tarea abierta: los diez pliegos, y son de Hugo
+
+> **Aviso 15/12:** Hugo dice que el pliego 7 está cerrado y que está con el 3, pero sus filas
+> no están en el repo. Las cifras de abajo son las del 23/11 hasta que se suban.
 
 **Avance: 5 de 10** — pliegos 1, 6, 9, 10 y 2, con 61 filas en
 [`corpus/anotaciones-pliegos.csv`](../corpus/anotaciones-pliegos.csv). Leídas 207 de las 700
@@ -58,6 +61,10 @@ filas, y la rúbrica va a salir de ellas.
    texto consolidado del BOE al redactar la rúbrica, nunca de memoria.
 2. **El sesgo por órgano de contratación.** Los pliegos salen de plantillas de cada órgano. Se
    muestrea un pliego por órgano, y no se da por generalizable una medición que no lo haga.
+
+**Orientación profesional, decidida el 15/12:** derecho digital (datos e IA), no contratación
+pública. La línea de pliegos se termina igual; el proyecto siguiente sale de esa área. Ver
+`LOG.md`.
 
 **Pendiente fuera del repo:** ninguna conversación todavía con alguien del sector. El consejo
 fijó el umbral de reversión en la primera conversación útil

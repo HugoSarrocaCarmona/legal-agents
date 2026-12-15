@@ -5,6 +5,10 @@
 revisión · vías sobre la mesa: despacho (principal), in-house y emprender · **oposiciones
 descartadas** · techo técnico: constructor.
 
+> ⚠️ **Superado en parte (15/12/2026).** La recomendación de §4 —administrativo con eje en
+> contratación pública— no la ha adoptado Hugo: se orienta a derecho digital (datos e IA). Siguen
+> en pie el análisis del mercado, la secuencia despacho → emprender y la §7. Ver `progress/LOG.md`.
+
 > **Registro de este informe.** Se te ha pedido crítica, no acompañamiento. Donde hay un dato lo
 > cito; donde hay un juicio mío lo marco como tal; y donde mi informe anterior ha quedado
 > desmentido por datos nuevos, lo digo antes que nada.

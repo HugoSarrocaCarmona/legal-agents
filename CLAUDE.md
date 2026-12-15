@@ -47,6 +47,10 @@ automaticen trabajo jurídico repetitivo, y convertirse en **especialista juríd
 crear y entender las herramientas**, no en usuario de herramientas ajenas. Esa doble condición
 es su tesis de valor y el criterio con el que hay que juzgar cualquier consejo que se le dé.
 
+**Orientación profesional (15/12/2026): derecho digital — protección de datos y regulación de
+IA.** No contratación pública: la línea de pliegos se termina como proyecto, no como carrera.
+Motivo y alcance, en `progress/LOG.md`.
+
 ### Lo que ha pedido expresamente
 
 1. **Exigirle más.** Si el siguiente paso razonable es más duro que el que propone, decirlo y
