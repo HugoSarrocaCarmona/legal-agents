@@ -101,6 +101,16 @@ Hugo**, y se toma después de leer los diez pliegos, no antes.
 > suministros, 85 págs), el más corto de los tres que quedan. Método y marcadores en
 > `corpus/PROTOCOLO-LECTURA.md`. El cierre de cada pliego sigue `.claude/skills/cerrar-pliego/SKILL.md`,
 > y las cifras de este bloque salen de `python3 scripts/corpus/recuento.py`, no de contar a mano.
+> **Al retomar, empezar por la Fase 0 de esa skill** (lo que Hugo debe tener claro y los errores
+> que no puede repetir), por encargo suyo.
+>
+> **Pliego 8 en curso (lote 37, mercaptopurina, una sola oferta y desierto).** 3 filas en el
+> anotador, revisadas el 22/12. Pendiente de Hugo: reescribir `como_se_falla` de las filas de
+> subsanación (cl. 2.2.4) y anormalmente baja (cl. 2.2.10) y el `que_exige` de la primera; mirar
+> el anexo VIII (p57) y llevarlo a notas de la fila del precio máximo; responder si la regla del
+> 30 % puede dispararse con una sola oferta; anotar el requerimiento (cl. 2.3.2, p23–26,
+> «retirado su oferta»); avisos del cuadro (casillas marcadas, cuadro H p8 «La vigencia se verá
+> interrumpida…»).
 >
 > **La señal aguanta, con n = 7:** `momento` sale **49 de admisión, 29 de ejecución y 1 de
 > valoración**. De las 49 de admisión, **22 caen entre la propuesta de adjudicación y la

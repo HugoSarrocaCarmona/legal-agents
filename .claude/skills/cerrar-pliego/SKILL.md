@@ -12,6 +12,30 @@ está en que Hugo aprenda a ver el riesgo, no en que la tabla quede limpia.
 Anotador: https://claude.ai/artifact/H3afyd3hCcDHgxdwczhNgC · colección `anotaciones` ·
 campo `pliego` = número de orden de `corpus/pliegos-a-leer.csv` (no el lote).
 
+## Fase 0 — al retomar la lectura
+
+Encargo de Hugo (22/12/2026): **cada vez que se retome la lectura de un pliego, antes de nada,
+recordarle lo que debe tener claro y los errores que no puede volver a cometer.** Breve, sin
+repetir la lista entera si no hace falta: los que ha cometido en el último pliego primero.
+
+Errores ya cometidos más de una vez, por orden de frecuencia:
+
+1. **Olvidar la etiqueta de tramo.** Si cuando se pierde el contrato «ya me habían elegido» →
+   `admision` + `tramo propuesta→formalización` en notas. Pliegos 1, 3 y 8.
+2. **`como_se_falla` con la consecuencia dentro, o abstracto** («no me da tiempo»). Tiene que
+   ser una escena: qué día, qué documento, qué hace el licitador. Pliegos 3 y 8.
+3. **Describir el umbral en vez del fallo** (anormalmente baja: quedar bajo la media no cuesta
+   nada; lo que cuesta es no justificar). Pliegos 3 y 8.
+4. **`quien_controla` incoherente entre pliegos.** Anormalmente baja = `organo`. Ante la duda,
+   buscar cómo se anotó lo mismo en un pliego anterior.
+5. **Cita que no coincide con el fallo**, o que no contiene la consecuencia.
+6. **«cl.» por «cuadro»** y anexos que se quedan en notas en vez de en `clausula`.
+7. **`que_exige` copiado de la cláusula** en vez de una frase propia.
+8. **Severidad antes de leer la cláusula de resolución.**
+
+Lo que debe tener claro: sin consecuencia no hay fila; las remisiones se siguen (Ctrl+F) antes
+de declarar un hueco; en los cuadros, las casillas marcadas solo se ven en el PDF.
+
 ## Fase 1 — «lee mis anotaciones»
 
 Leer las filas del pliego (`ArtifactData query`, `where pliego == N`) y contrastar cada una con
