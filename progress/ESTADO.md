@@ -99,7 +99,8 @@ Hugo**, y se toma después de leer los diez pliegos, no antes.
 > 35/25, lote 8 de vídeo proyección de un contrato mixto de 8 lotes), 8 filas, cerrado el
 > 22/12/2026. Las 79 están en `corpus/anotaciones-pliegos.csv`. Siguiente: **pliego 8** (Zaragoza 2,
 > suministros, 85 págs), el más corto de los tres que quedan. Método y marcadores en
-> `corpus/PROTOCOLO-LECTURA.md`.
+> `corpus/PROTOCOLO-LECTURA.md`. El cierre de cada pliego sigue `.claude/skills/cerrar-pliego/SKILL.md`,
+> y las cifras de este bloque salen de `python3 scripts/corpus/recuento.py`, no de contar a mano.
 >
 > **La señal aguanta, con n = 7:** `momento` sale **49 de admisión, 29 de ejecución y 1 de
 > valoración**. De las 49 de admisión, **22 caen entre la propuesta de adjudicación y la
