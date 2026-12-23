@@ -104,13 +104,14 @@ Hugo**, y se toma después de leer los diez pliegos, no antes.
 > **Al retomar, empezar por la Fase 0 de esa skill** (lo que Hugo debe tener claro y los errores
 > que no puede repetir), por encargo suyo.
 >
-> **Pliego 8 en curso (lote 37, mercaptopurina, una sola oferta y desierto).** 3 filas en el
-> anotador, revisadas el 22/12. Pendiente de Hugo: reescribir `como_se_falla` de las filas de
-> subsanación (cl. 2.2.4) y anormalmente baja (cl. 2.2.10) y el `que_exige` de la primera; mirar
-> el anexo VIII (p57) y llevarlo a notas de la fila del precio máximo; responder si la regla del
-> 30 % puede dispararse con una sola oferta; anotar el requerimiento (cl. 2.3.2, p23–26,
-> «retirado su oferta»); avisos del cuadro (casillas marcadas, cuadro H p8 «La vigencia se verá
-> interrumpida…»).
+> **Pliego 8 en curso (lote 37, mercaptopurina, una sola oferta y desierto).** 4 filas en el
+> anotador, revisadas y cerradas el 23/12: subsanación (cl. 2.2.4), precio máximo (cuadro B; el
+> anexo VIII al que remite la cl. 2.1.4 está en blanco), anormalmente baja (cl. 2.2.10; con una
+> sola oferta no puede dispararse) y requerimiento (cl. 2.3.2; el PCAP calla la penalidad del 3 %
+> del art. 150.2 LCSP). Pendiente de Hugo: comprobar en el PDF las casillas del cuadro Q (p9,
+> garantía definitiva) y H (p8, prórroga); decidir si el cuadro H «La vigencia se verá
+> interrumpida…» es fila (buscar «interrump» e «indemniz»; PPT p6 sobre la cuantía no definida);
+> y seguir con la ejecución (cl. 3–7, p27–35, y anexos XII–XVI, p68–73).
 >
 > **La señal aguanta, con n = 7:** `momento` sale **49 de admisión, 29 de ejecución y 1 de
 > valoración**. De las 49 de admisión, **22 caen entre la propuesta de adjudicación y la
