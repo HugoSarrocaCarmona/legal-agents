@@ -108,10 +108,14 @@ Hugo**, y se toma después de leer los diez pliegos, no antes.
 > anotador, revisadas y cerradas el 23/12: subsanación (cl. 2.2.4), precio máximo (cuadro B; el
 > anexo VIII al que remite la cl. 2.1.4 está en blanco), anormalmente baja (cl. 2.2.10; con una
 > sola oferta no puede dispararse) y requerimiento (cl. 2.3.2; el PCAP calla la penalidad del 3 %
-> del art. 150.2 LCSP). Pendiente de Hugo: comprobar en el PDF las casillas del cuadro Q (p9,
-> garantía definitiva) y H (p8, prórroga); decidir si el cuadro H «La vigencia se verá
-> interrumpida…» es fila (buscar «interrump» e «indemniz»; PPT p6 sobre la cuantía no definida);
-> y seguir con la ejecución (cl. 3–7, p27–35, y anexos XII–XVI, p68–73).
+> del art. 150.2 LCSP). El 24/12, 5 filas de ejecución: contrato sin efecto si el SALUD adjudica
+> de forma centralizada (sin indemnización), demora (hueco: los 3 primeros días de demora en
+> ordinarios no tienen penalidad), condición especial medioambiental (causa de resolución marcada),
+> sobrecostes por desabastecimiento (sin tope: la regla de severidad no lo cubre) y reposición de
+> defectuosos. Total 9. Pendiente de Hugo: calidad con dos consecuencias (anexo XIII p69 frente a
+> PPT p7, «llevará consigo la resolución»); anexo XIV (p71: también marca los criterios de
+> adjudicación como obligación esencial) y XVI vacío (p73); las dos causas de exclusión del PPT
+> (Ctrl+F «exclusión», p9–10: autorización AEMPS y muestras).
 >
 > **La señal aguanta, con n = 7:** `momento` sale **49 de admisión, 29 de ejecución y 1 de
 > valoración**. De las 49 de admisión, **22 caen entre la propuesta de adjudicación y la
