@@ -117,6 +117,13 @@ Hugo**, y se toma después de leer los diez pliegos, no antes.
 > adjudicación como obligación esencial) y XVI vacío (p73); las dos causas de exclusión del PPT
 > (Ctrl+F «exclusión», p9–10: autorización AEMPS y muestras).
 >
+> **Decidido el 24/12: los pliegos 4 y 5 se leen en frío.** Los mapas con preguntas guiadas de
+> los pliegos 1–3 y 6–10 contaminan el patrón: parte de lo anotado se encontró porque Claude
+> señaló dónde mirar. En el 4 y el 5 Claude da solo los rangos de página, sin preguntas, y hace
+> su propia lectura por separado sin enseñarla. Al cerrar se compara: lo que solo ve Hugo (lo que
+> aporta la lectura humana), lo que solo ve Claude (margen de aprendizaje) y lo común (la base
+> fiable de la rúbrica).
+>
 > **La señal aguanta, con n = 7:** `momento` sale **49 de admisión, 29 de ejecución y 1 de
 > valoración**. De las 49 de admisión, **22 caen entre la propuesta de adjudicación y la
 > formalización** (4 del pliego 1, 3 del 6, 3 del 9, 2 del 10, 5 del 2, 2 del 7 y 3 del 3). En el
