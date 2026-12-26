@@ -112,10 +112,20 @@ Hugo**, y se toma después de leer los diez pliegos, no antes.
 > de forma centralizada (sin indemnización), demora (hueco: los 3 primeros días de demora en
 > ordinarios no tienen penalidad), condición especial medioambiental (causa de resolución marcada),
 > sobrecostes por desabastecimiento (sin tope: la regla de severidad no lo cubre) y reposición de
-> defectuosos. Total 9. Pendiente de Hugo: calidad con dos consecuencias (anexo XIII p69 frente a
-> PPT p7, «llevará consigo la resolución»); anexo XIV (p71: también marca los criterios de
-> adjudicación como obligación esencial) y XVI vacío (p73); las dos causas de exclusión del PPT
-> (Ctrl+F «exclusión», p9–10: autorización AEMPS y muestras).
+> defectuosos. El 26/12, 4 más: calidad (márgenes sin definir en ningún sitio), criterios de
+> adjudicación como obligación esencial, muestras y autorización AEMPS. Total 13.
+>
+> **Hallazgo del pliego 8 — hipótesis del desierto del lote 37.** El criterio 1.1 del grupo 3
+> (anexo XI, p62) excluye la oferta «si la muestra aportada es en frasco». Hugo comprobó en CIMA
+> (AEMPS) que la ficha técnica de la mercaptopurina 50 mg comprimidos indica frasco de vidrio. Si
+> no hay otra presentación en blíster, el pliego excluye el producto que se vende, y el único
+> licitador queda fuera. Es hipótesis, no hecho: el motivo del desierto no está publicado. Es el
+> primer caso del corpus en que **el riesgo se detecta antes de licitar con el propio pliego y una
+> fuente pública**, y la respuesta correcta del licitador no es leer mejor sino impugnar el pliego
+> (cuadro V: recurso especial ante el TACPA) o pedir aclaración.
+>
+> Pendiente de Hugo para cerrar el 8: la fila de la exclusión por frasco (anexo XI p62, con la
+> comprobación de CIMA en notas) y la nota sobre el anexo XVI vacío (p73).
 >
 > **Decidido el 24/12: los pliegos 4 y 5 se leen en frío.** Los mapas con preguntas guiadas de
 > los pliegos 1–3 y 6–10 contaminan el patrón: parte de lo anotado se encontró porque Claude
