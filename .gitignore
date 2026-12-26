@@ -23,3 +23,5 @@ scratch/
 Inputs/
 Archive/
 .git-backup/
+__pycache__/
+*.pyc
