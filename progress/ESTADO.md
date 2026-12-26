@@ -116,16 +116,17 @@ Hugo**, y se toma después de leer los diez pliegos, no antes.
 > adjudicación como obligación esencial, muestras y autorización AEMPS. Total 13.
 >
 > **Hallazgo del pliego 8 — hipótesis del desierto del lote 37.** El criterio 1.1 del grupo 3
-> (anexo XI, p62) excluye la oferta «si la muestra aportada es en frasco». Hugo comprobó en CIMA
-> (AEMPS) que la ficha técnica de la mercaptopurina 50 mg comprimidos indica frasco de vidrio. Si
-> no hay otra presentación en blíster, el pliego excluye el producto que se vende, y el único
-> licitador queda fuera. Es hipótesis, no hecho: el motivo del desierto no está publicado. Es el
-> primer caso del corpus en que **el riesgo se detecta antes de licitar con el propio pliego y una
-> fuente pública**, y la respuesta correcta del licitador no es leer mejor sino impugnar el pliego
-> (cuadro V: recurso especial ante el TACPA) o pedir aclaración.
+> (anexo XI, p62) excluye la oferta «si la muestra aportada es en frasco». Comprobado en CIMA
+> (AEMPS, sección 6.5 de cada ficha técnica, 26/12): de las tres mercaptopurinas 50 mg
+> comprimidos comercializadas, **Aspen y Qualix van en frasco de vidrio y Silver Pharma en
+> blíster**. El pliego excluye 2 de los 3 productos del mercado: restricción fuerte de la
+> competencia, pero no explica por sí sola el desierto (el motivo no está publicado; sería la causa
+> si la única oferta era de un producto en frasco). Es el primer caso del corpus en que **el riesgo
+> se detecta antes de licitar cruzando el pliego con un registro público**, y la respuesta del
+> licitador afectado no es leer mejor sino impugnar el pliego (cuadro V: recurso especial ante el
+> TACPA) o pedir aclaración.
 >
-> Pendiente de Hugo para cerrar el 8: la fila de la exclusión por frasco (anexo XI p62, con la
-> comprobación de CIMA en notas) y la nota sobre el anexo XVI vacío (p73).
+> Pendiente de Hugo para cerrar el 8: corregir la fila del frasco tras la revisión del 26/12.
 >
 > **Decidido el 24/12: los pliegos 4 y 5 se leen en frío.** Los mapas con preguntas guiadas de
 > los pliegos 1–3 y 6–10 contaminan el patrón: parte de lo anotado se encontró porque Claude
