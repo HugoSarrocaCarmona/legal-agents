@@ -91,29 +91,29 @@ Hugo**, y se toma después de leer los diez pliegos, no antes.
 
 ## Siguiente tarea: los diez pliegos, y son de Hugo
 
-> **Avance: 7 de 10.** Pliego 1 (ASEPEYO, CP00004/2025), 8 filas. Pliego 6 (Llíria, 1401Q/2025),
+> **Avance: 8 de 10.** Pliego 1 (ASEPEYO, CP00004/2025), 8 filas. Pliego 6 (Llíria, 1401Q/2025),
 > 9 filas. Pliego 9 (Briviesca, 922/2025, obras), 15 filas. Pliego 10 (Gijón, 73234W/2024,
 > servicios, repartido en CCP, pliego modelo y PPT), 11 filas. Pliego 2 (TRAGSA, TSA0079889,
 > servicios de limpieza en altura), 18 filas. Pliego 7 (Junta de Castilla y León, A2025/010638,
 > obras con fondos europeos y tramitación urgente), 10 filas. Pliego 3 (Puerto del Rosario, SS
-> 35/25, lote 8 de vídeo proyección de un contrato mixto de 8 lotes), 8 filas, cerrado el
-> 22/12/2026. Las 79 están en `corpus/anotaciones-pliegos.csv`. Siguiente: **pliego 8** (Zaragoza 2,
-> suministros, 85 págs), el más corto de los tres que quedan. Método y marcadores en
+> 35/25, lote 8 de vídeo proyección de un contrato mixto de 8 lotes), 8 filas. Pliego 8 (Zaragoza 2,
+> SAS_Z2_2025_PA_141, lote 37 de mercaptopurina), 14 filas, cerrado el 26/12/2026. Las 93 están
+> en `corpus/anotaciones-pliegos.csv`. Siguiente: **pliego 4** (Intendencia de Asuntos Económicos
+> Centro, suministros, 115 págs), **en frío** (ver abajo). Método y marcadores en
 > `corpus/PROTOCOLO-LECTURA.md`. El cierre de cada pliego sigue `.claude/skills/cerrar-pliego/SKILL.md`,
 > y las cifras de este bloque salen de `python3 scripts/corpus/recuento.py`, no de contar a mano.
 > **Al retomar, empezar por la Fase 0 de esa skill** (lo que Hugo debe tener claro y los errores
 > que no puede repetir), por encargo suyo.
 >
-> **Pliego 8 en curso (lote 37, mercaptopurina, una sola oferta y desierto).** 4 filas en el
-> anotador, revisadas y cerradas el 23/12: subsanación (cl. 2.2.4), precio máximo (cuadro B; el
-> anexo VIII al que remite la cl. 2.1.4 está en blanco), anormalmente baja (cl. 2.2.10; con una
-> sola oferta no puede dispararse) y requerimiento (cl. 2.3.2; el PCAP calla la penalidad del 3 %
-> del art. 150.2 LCSP). El 24/12, 5 filas de ejecución: contrato sin efecto si el SALUD adjudica
-> de forma centralizada (sin indemnización), demora (hueco: los 3 primeros días de demora en
-> ordinarios no tienen penalidad), condición especial medioambiental (causa de resolución marcada),
-> sobrecostes por desabastecimiento (sin tope: la regla de severidad no lo cubre) y reposición de
-> defectuosos. El 26/12, 4 más: calidad (márgenes sin definir en ningún sitio), criterios de
-> adjudicación como obligación esencial, muestras y autorización AEMPS. Total 13.
+> **Pliego 8 (lote 37, una sola oferta y desierto, motivo no publicado).** Lo que enseña: el
+> anexo VIII de precios máximos al que remite la cl. 2.1.4 está en blanco y el PPT da el precio
+> con IVA; el PCAP calla la penalidad del 3 % del art. 150.2 LCSP; el contrato queda sin efecto,
+> sin indemnización, si el SALUD adjudica de forma centralizada (`organo`, no `tercero`: es la
+> misma Administración); los tres primeros días de demora en pedidos ordinarios no tienen
+> penalidad; los «márgenes de calidad» cuyo incumplimiento resuelve el contrato no se definen en
+> ningún sitio; el anexo XVI de causas de resolución está vacío y las causas hay que reunirlas de
+> cinco sitios; y los sobrecostes por desabastecimiento no son penalidad, así que no tienen tope.
+> Las casillas de los anexos (XII, XIII, XIV, cuadro Q) solo se leen en el PDF renderizado.
 >
 > **Hallazgo del pliego 8 — hipótesis del desierto del lote 37.** El criterio 1.1 del grupo 3
 > (anexo XI, p62) excluye la oferta «si la muestra aportada es en frasco». Comprobado en CIMA
@@ -124,9 +124,8 @@ Hugo**, y se toma después de leer los diez pliegos, no antes.
 > si la única oferta era de un producto en frasco). Es el primer caso del corpus en que **el riesgo
 > se detecta antes de licitar cruzando el pliego con un registro público**, y la respuesta del
 > licitador afectado no es leer mejor sino impugnar el pliego (cuadro V: recurso especial ante el
-> TACPA) o pedir aclaración.
->
-> Pendiente de Hugo para cerrar el 8: corregir la fila del frasco tras la revisión del 26/12.
+> TACPA) o pedir aclaración. Apunta a una capacidad del producto que ningún pliego anterior
+> sugería: **contrastar el pliego con registros públicos**, no solo leerlo.
 >
 > **Decidido el 24/12: los pliegos 4 y 5 se leen en frío.** Los mapas con preguntas guiadas de
 > los pliegos 1–3 y 6–10 contaminan el patrón: parte de lo anotado se encontró porque Claude
@@ -135,9 +134,10 @@ Hugo**, y se toma después de leer los diez pliegos, no antes.
 > aporta la lectura humana), lo que solo ve Claude (margen de aprendizaje) y lo común (la base
 > fiable de la rúbrica).
 >
-> **La señal aguanta, con n = 7:** `momento` sale **49 de admisión, 29 de ejecución y 1 de
-> valoración**. De las 49 de admisión, **22 caen entre la propuesta de adjudicación y la
-> formalización** (4 del pliego 1, 3 del 6, 3 del 9, 2 del 10, 5 del 2, 2 del 7 y 3 del 3). En el
+> **La señal aguanta, con n = 8:** `momento` sale **56 de admisión, 36 de ejecución y 1 de
+> valoración**. De las 56 de admisión, **24 caen entre la propuesta de adjudicación y la
+> formalización** (4 del pliego 1, 5 del 2, 3 del 3, 3 del 6, 2 del 7, 2 del 8, 3 del 9 y 2 del
+> 10). El pliego 8 es el primero con tantas filas de ejecución como de admisión (7 y 7). En el
 > pliego 3 la garantía definitiva **no se puede subsanar**, y el pliego lo apoya en una resolución
 > del tribunal de contratos de Canarias: primera cita de doctrina en el corpus. En el pliego 7
 > la **urgencia reduce a la mitad** los plazos de ese tramo: 5 días hábiles para el requerimiento y
@@ -155,20 +155,24 @@ Hugo**, y se toma después de leer los diez pliegos, no antes.
 > contrato cae si la Administración retira el encargo a Tragsa (`quien_controla` = `tercero`).
 >
 > **Cautela de recuento:** 5 filas de admisión del pliego 9 salen de una sola lista (cl. 14). Si
-> se cuentan como una, la admisión baja a 45 de 75.
+> se cuentan como una, la admisión baja a 52 de 89.
 >
 > **Cautela de método:** en el pliego 9, Claude redactó el criterio de 5 filas; en el pliego 10,
 > Claude reescribió `como_se_falla` en 8 de las 11 filas y rehízo la de la garantía; en el pliego
 > 2, Claude añadió 5 filas de ejecución (lo dicen sus `notas`) y reescribió `como_se_falla` en 9
 > de las 13 de Hugo; en el pliego 7, las 10 filas las detectó Hugo, y Claude reescribió
 > `como_se_falla` en 9 tras explicarle cada corrección; en el pliego 3, las 8 las detectó Hugo y
-> Claude corrigió citas y `como_se_falla` tras explicárselo. Al agrupar hay que tenerlo presente.
+> Claude corrigió citas y `como_se_falla` tras explicárselo; en el pliego 8, las 14 las detectó
+> Hugo con un mapa de preguntas guiadas, y Claude reescribió `como_se_falla` en 10 tras explicárselo
+> y comprobó las casillas en el PDF renderizado. Al agrupar hay que tenerlo presente: por eso el 4 y
+> el 5 se leen en frío.
 >
 > **Regla de severidad fijada el 20/10/2026**: pierdes el contrato o te prohíben contratar =
-> `alta`; pierdes dinero acotado = `media`; molestia = `baja`. **69 de 79 filas son `alta`**: la
+> `alta`; pierdes dinero acotado = `media`; molestia = `baja`. **80 de 93 filas son `alta`**: la
 > columna ya no discrimina. En el pliego 3 la demora se marcó `baja` (3 € al día) y hubo que
 > volver a `alta` al leer la cláusula de resolución: la severidad no se fija antes de leer la
-> resolución. Se revisa al inducir la rúbrica, no antes.
+> resolución. El pliego 8 destapa un hueco: **dinero sin tope** (sobrecostes por desabastecimiento)
+> no cabe en ninguna de las tres. Se revisa al inducir la rúbrica, no antes.
 
 **Paso 2 — la rúbrica, inducida.** `corpus/rubrica-riesgos-lcsp.md` es un catálogo **cerrado**
 —la métrica empareja por `id`— pero **se induce, no se deduce**: leer diez pliegos a mano,
