@@ -132,7 +132,9 @@ Hugo**, y se toma después de leer los diez pliegos, no antes.
 > señaló dónde mirar. En el 4 y el 5 Claude da solo los rangos de página, sin preguntas, y hace
 > su propia lectura por separado sin enseñarla. Al cerrar se compara: lo que solo ve Hugo (lo que
 > aporta la lectura humana), lo que solo ve Claude (margen de aprendizaje) y lo común (la base
-> fiable de la rúbrica).
+> fiable de la rúbrica). **La lectura de Claude del pliego 4 está hecha (28/12) y guardada en la
+> base del anotador, colección `lectura_claude`, documento `p4`**: no se enseña a Hugo hasta que
+> cierre sus filas.
 >
 > **La señal aguanta, con n = 8:** `momento` sale **56 de admisión, 36 de ejecución y 1 de
 > valoración**. De las 56 de admisión, **24 caen entre la propuesta de adjudicación y la
