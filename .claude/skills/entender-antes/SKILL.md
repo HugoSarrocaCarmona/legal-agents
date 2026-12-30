@@ -25,7 +25,7 @@ de llamar a ninguna otra herramienta:**
 - **Que el «qué no» sea de este encargo.** «No inventar datos» vale para todo y
   no aclara nada; «no tocar los `risk_flags`, solo el resumen» sí.
 - **Breve.** Una o dos frases por punto. Si es una pregunta o un encargo pequeño,
-  los tres caben en una sola frase, y después se responde o se hace.
+  los tres caben en una sola frase.
 
 El orden importa: con el fichero ya creado, Hugo no puede corregir nada a tiempo.
 Contarlo en el resumen final no lo sustituye. Si para entender el encargo hace falta
@@ -48,8 +48,8 @@ cada una con la opción que se recomienda y por qué.
 el turno, esperando su visto bueno. No crear ni modificar nada en ese turno: si se
 empieza a la vez que se explica, Hugo ya no llega a corregirlo.
 
-La excepción es lo difícil de deshacer (borrar, enviar, publicar): eso se confirma
-aunque el encargo esté claro.
+Ese visto bueno cubre lo que se ha explicado. Lo difícil de deshacer que no estuviera
+ahí (borrar, enviar, publicar) se confirma aparte.
 
 ## 3. Cuando conteste
 
