@@ -91,15 +91,16 @@ Hugo**, y se toma después de leer los diez pliegos, no antes.
 
 ## Siguiente tarea: los diez pliegos, y son de Hugo
 
-> **Avance: 8 de 10.** Pliego 1 (ASEPEYO, CP00004/2025), 8 filas. Pliego 6 (Llíria, 1401Q/2025),
+> **Avance: 9 de 10.** Pliego 1 (ASEPEYO, CP00004/2025), 8 filas. Pliego 6 (Llíria, 1401Q/2025),
 > 9 filas. Pliego 9 (Briviesca, 922/2025, obras), 15 filas. Pliego 10 (Gijón, 73234W/2024,
 > servicios, repartido en CCP, pliego modelo y PPT), 11 filas. Pliego 2 (TRAGSA, TSA0079889,
 > servicios de limpieza en altura), 18 filas. Pliego 7 (Junta de Castilla y León, A2025/010638,
 > obras con fondos europeos y tramitación urgente), 10 filas. Pliego 3 (Puerto del Rosario, SS
 > 35/25, lote 8 de vídeo proyección de un contrato mixto de 8 lotes), 8 filas. Pliego 8 (Zaragoza 2,
-> SAS_Z2_2025_PA_141, lote 37 de mercaptopurina), 14 filas, cerrado el 26/12/2026. Las 93 están
-> en `corpus/anotaciones-pliegos.csv`. Siguiente: **pliego 4** (Intendencia de Asuntos Económicos
-> Centro, suministros, 115 págs), **en frío** (ver abajo). Método y marcadores en
+> SAS_Z2_2025_PA_141, lote 37 de mercaptopurina), 14 filas, cerrado el 26/12/2026. Pliego 4 (Intendencia de Asuntos
+> Económicos Centro, 2025/ETSAE0038/00003080E, lote 1 de electrodomésticos), 12 filas, leído en
+> frío y cerrado el 30/12/2026. Las 105 están en `corpus/anotaciones-pliegos.csv`. Siguiente y
+> último: **pliego 5** (Mutual Midat Cyclops, N202500478, 158 págs), **en frío** (ver abajo). Método y marcadores en
 > `corpus/PROTOCOLO-LECTURA.md`. El cierre de cada pliego sigue `.claude/skills/cerrar-pliego/SKILL.md`,
 > y las cifras de este bloque salen de `python3 scripts/corpus/recuento.py`, no de contar a mano.
 > **Al retomar, empezar por la Fase 0 de esa skill** (lo que Hugo debe tener claro y los errores
@@ -132,14 +133,21 @@ Hugo**, y se toma después de leer los diez pliegos, no antes.
 > señaló dónde mirar. En el 4 y el 5 Claude da solo los rangos de página, sin preguntas, y hace
 > su propia lectura por separado sin enseñarla. Al cerrar se compara: lo que solo ve Hugo (lo que
 > aporta la lectura humana), lo que solo ve Claude (margen de aprendizaje) y lo común (la base
-> fiable de la rúbrica). **La lectura de Claude del pliego 4 está hecha (28/12) y guardada en la
-> base del anotador, colección `lectura_claude`, documento `p4`**: no se enseña a Hugo hasta que
-> cierre sus filas.
+> fiable de la rúbrica).
 >
-> **La señal aguanta, con n = 8:** `momento` sale **56 de admisión, 36 de ejecución y 1 de
-> valoración**. De las 56 de admisión, **24 caen entre la propuesta de adjudicación y la
-> formalización** (4 del pliego 1, 5 del 2, 3 del 3, 3 del 6, 2 del 7, 2 del 8, 3 del 9 y 2 del
-> 10). El pliego 8 es el primero con tantas filas de ejecución como de admisión (7 y 7). En el
+> **Resultado del pliego 4 en frío** (detalle en `corpus/lectura-en-frio.csv`): 22 riesgos
+> distintos, **7 vistos por los dos, 5 solo por Hugo y 10 solo por Claude**. Hugo encuentra los
+> riesgos que una cláusula enuncia con palabras y se le escapan los que salen de **cruzar dos
+> datos** (el CPV de la p46 con el de la p53, importes con y sin IVA, plazo y fecha tope). Claude
+> buscó anomalías, se saltó cláusulas corrientes y **no leyó la p3 del PPT**, donde está la regla
+> de exclusión más cercana al motivo publicado; además retiró un riesgo propio (marcas «tipo») que
+> esa página desmiente. Ninguna de las dos lecturas basta sola. Los 10 de Claude **no** entran en
+> `corpus/anotaciones-pliegos.csv`: dejaría de ser una lectura independiente. Es un solo pliego.
+>
+> **La señal aguanta, con n = 9:** `momento` sale **62 de admisión, 42 de ejecución y 1 de
+> valoración**. De las 62 de admisión, **26 caen entre la propuesta de adjudicación y la
+> formalización** (4 del pliego 1, 5 del 2, 3 del 3, 2 del 4, 3 del 6, 2 del 7, 2 del 8, 3 del 9 y
+> 2 del 10). Los pliegos 4 y 8 tienen tantas filas de ejecución como de admisión (6 y 6, 7 y 7). En el
 > pliego 3 la garantía definitiva **no se puede subsanar**, y el pliego lo apoya en una resolución
 > del tribunal de contratos de Canarias: primera cita de doctrina en el corpus. En el pliego 7
 > la **urgencia reduce a la mitad** los plazos de ese tramo: 5 días hábiles para el requerimiento y
@@ -157,7 +165,7 @@ Hugo**, y se toma después de leer los diez pliegos, no antes.
 > contrato cae si la Administración retira el encargo a Tragsa (`quien_controla` = `tercero`).
 >
 > **Cautela de recuento:** 5 filas de admisión del pliego 9 salen de una sola lista (cl. 14). Si
-> se cuentan como una, la admisión baja a 52 de 89.
+> se cuentan como una, la admisión baja a 58 de 101.
 >
 > **Cautela de método:** en el pliego 9, Claude redactó el criterio de 5 filas; en el pliego 10,
 > Claude reescribió `como_se_falla` en 8 de las 11 filas y rehízo la de la garantía; en el pliego
@@ -166,11 +174,13 @@ Hugo**, y se toma después de leer los diez pliegos, no antes.
 > `como_se_falla` en 9 tras explicarle cada corrección; en el pliego 3, las 8 las detectó Hugo y
 > Claude corrigió citas y `como_se_falla` tras explicárselo; en el pliego 8, las 14 las detectó
 > Hugo con un mapa de preguntas guiadas, y Claude reescribió `como_se_falla` en 10 tras explicárselo
-> y comprobó las casillas en el PDF renderizado. Al agrupar hay que tenerlo presente: por eso el 4 y
-> el 5 se leen en frío.
+> y comprobó las casillas en el PDF renderizado; en el pliego 4, las 12 las detectó Hugo sin guía, y
+> Claude corrigió citas, `que_exige` y notas (las contradicciones internas de tres filas son de
+> Claude) y reescribió `como_se_falla` en la de salarios. Al agrupar hay que tenerlo presente: por
+> eso el 4 y el 5 se leen en frío.
 >
 > **Regla de severidad fijada el 20/10/2026**: pierdes el contrato o te prohíben contratar =
-> `alta`; pierdes dinero acotado = `media`; molestia = `baja`. **80 de 93 filas son `alta`**: la
+> `alta`; pierdes dinero acotado = `media`; molestia = `baja`. **90 de 105 filas son `alta`**: la
 > columna ya no discrimina. En el pliego 3 la demora se marcó `baja` (3 € al día) y hubo que
 > volver a `alta` al leer la cláusula de resolución: la severidad no se fija antes de leer la
 > resolución. El pliego 8 destapa un hueco: **dinero sin tope** (sobrecostes por desabastecimiento)

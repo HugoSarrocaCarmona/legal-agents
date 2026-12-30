@@ -32,6 +32,11 @@ Errores ya cometidos más de una vez, por orden de frecuencia:
 6. **«cl.» por «cuadro»** y anexos que se quedan en notas en vez de en `clausula`.
 7. **`que_exige` copiado de la cláusula** en vez de una frase propia.
 8. **Severidad antes de leer la cláusula de resolución.**
+9. **No cruzar datos del cuadro.** Leer cada apartado suelto: en el pliego 4 se escaparon el CPV de
+   la solvencia frente al del objeto, los importes con y sin IVA y el plazo frente a la fecha tope.
+
+Al dar el mapa de páginas, Claude incluye el PPT desde la primera página: en el pliego 4 dejó
+fuera la p3, que contenía una causa de exclusión.
 
 Lo que debe tener claro: sin consecuencia no hay fila; las remisiones se siguen (Ctrl+F) antes
 de declarar un hueco; en los cuadros, las casillas marcadas solo se ven en el PDF.

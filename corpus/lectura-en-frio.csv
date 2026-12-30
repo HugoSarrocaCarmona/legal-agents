@@ -1,0 +1,23 @@
+pliego,quien_lo_ve,momento,clausula,riesgo,notas
+4,ambos,admision,"cl. 20, p23 · cuadro 11.2, p55",Oferta anormalmente baja sin justificar en 5 días hábiles,
+4,ambos,admision,"cl. 21, p23–25",Requerimiento de 7 días hábiles tras la propuesta,
+4,ambos,admision,"cl. 24, p26–27",Formalización en 15 días hábiles,
+4,ambos,ejecucion,"cl. 35, p31–32 · cuadro 18, p59",Demora: 5 % y posible resolución,la contradicción «diaria» / 5 % fijo la vio Claude
+4,ambos,ejecucion,"cl. 41, p36 · cuadro 18, p59",Subcontratar sin cumplir las condiciones: 50 % del contrato,el choque con el tope del 10 % de la cl. 35 lo vio Claude
+4,ambos,ejecucion,"cuadro 15, p58 · cuadro 18, p59 · cuadro 27, p62",Incumplir una condición especial de ejecución,"la doble vía penalidad / resolución la vio Claude; la duda entre el 5 % y el 10 %, Hugo"
+4,ambos,ejecucion,"PPT 4.5, p19",Material defectuoso: reposición en 10 días,
+4,solo hugo,admision,"cl. 17, p17",Registro incompleto en la PLACSP,
+4,solo hugo,admision,"cl. 18, p18",Falta de información en la oferta,Claude la leyó y no la recogió en su lista
+4,solo hugo,admision,"PPT 2, p3",Exclusión por falta de datos técnicos del equipo,fuera del mapa de páginas que dio Claude; regla más cercana al motivo publicado
+4,solo hugo,ejecucion,"cl. 43, p37 · cl. 50, p42",Impago de salarios: penalidad en una cláusula y resolución en otra,
+4,solo hugo,ejecucion,"cl. 46, p39 · cuadro 18, p59",No indemnizar daños a terceros: 10 %,
+4,solo claude,admision,"cuadro 9.1, p53 · cuadro 1.1, p46",Solvencia técnica del lote 1 (CPV 39710000) pedida con el CPV de mobiliario (39100000) y tres primeros dígitos,"posible divergencia, verificar en anclaje"
+4,solo claude,admision,"cuadro 9.1, p53 · cuadro 4, p48 · PPT anexo I, p21","Umbrales de solvencia calculados con IVA: 17.775 € son 1,5 × 11.850; sin IVA serían 14.690 €","posible divergencia con el art. 87 LCSP, verificar en anclaje"
+4,solo claude,admision,"PPT 3.1, p9",Clases energéticas A++ y A+++ de la etiqueta anterior a 2021,"hipótesis del desierto, sin probar"
+4,solo claude,admision,"cl. 18.A.6, p20 · PPT anexo I, p21",Precios unitarios del PPT con IVA y presupuesto del PCAP sin IVA: ofertar por encima del presupuesto,
+4,solo claude,admision,"cl. 13, p13",Inscripción en el ROLECE exigida a la fecha final de ofertas,
+4,solo claude,admision,"cl. 21, p25","Declaración falseada, ocultada o que no puede completarse: exclusión y prohibición de contratar",tramo propuesta→formalización
+4,solo claude,ejecucion,"cuadro 7.1, p51","Tope fijo del 30/11/2025, que puede dejar el plazo por debajo de 45 días",resultado publicado el 27/10/2025
+4,solo claude,ejecucion,"cuadro 27, p62",Facturar mal los precios ofertados: resolución,
+4,solo claude,ejecucion,"cuadro 20.1, p59",Pago único tras recibir la totalidad,
+4,solo claude,ejecucion,"cl. 49, p41",Rechazo de los bienes durante los 24 meses de garantía,
