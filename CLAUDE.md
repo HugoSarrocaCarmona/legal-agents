@@ -64,6 +64,11 @@ es su tesis de valor y el criterio con el que hay que juzgar cualquier consejo q
    protocolo». En la terminal son clicables y le ahorran buscarlos. Vale también para el código:
    `scripts/placsp/analiza_desiertos.py`, y con número de línea cuando se hable de una parte
    concreta.
+7. **Demostrar que se le ha entendido antes de empezar.** Ante cualquier cuestión o encargo nuevo,
+   incluidos los sencillos, lo primero es la skill `entender-antes`
+   (`.claude/skills/entender-antes/SKILL.md`): decir con palabras propias qué quiere, para qué es
+   y qué no hay que hacer, y preguntar lo que no esté claro antes de ponerse. Si hay que
+   crear o cambiar algo, el turno termina con esa explicación y se espera su visto bueno.
 
 ### Patrones observados que conviene vigilar
 
