@@ -144,6 +144,10 @@ Hugo**, y se toma después de leer los diez pliegos, no antes.
 > esa página desmiente. Ninguna de las dos lecturas basta sola. Los 10 de Claude **no** entran en
 > `corpus/anotaciones-pliegos.csv`: dejaría de ser una lectura independiente. Es un solo pliego.
 >
+> **Pliego 5 en frío: lectura de Claude hecha y guardada el 31/12/2026**, antes de que Hugo
+> anotara nada, en la colección `lectura_claude` (documento `p5`) del anotador. No se le enseña
+> ni se le resume hasta que diga que ha terminado. Esta vez cubre el PPT entero.
+>
 > **La señal aguanta, con n = 9:** `momento` sale **62 de admisión, 42 de ejecución y 1 de
 > valoración**. De las 62 de admisión, **26 caen entre la propuesta de adjudicación y la
 > formalización** (4 del pliego 1, 5 del 2, 3 del 3, 2 del 4, 3 del 6, 2 del 7, 2 del 8, 3 del 9 y
